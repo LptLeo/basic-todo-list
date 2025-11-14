@@ -1,0 +1,37 @@
+* {
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 100px 80px;
+}
+
+h1 {
+    width: 250px;
+    margin: 100px auto;
+    text-align: center;
+}
+
+#cards {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    margin: 0 auto;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+#cards .card {
+    border: 1px solid #cccccc;
+    padding: 4px 8px;
+    width: 100%;
+}
+
+#cards .card .card-title {
+    margin: 0 0 4px 0;
+}
+
+#cards .card .card-body {
+    height: 100%;
+}
